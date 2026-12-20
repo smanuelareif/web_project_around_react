@@ -8,7 +8,9 @@ Around the U.S. é uma aplicação web que apresenta cartões com imagens de dif
 
 ## Acesse o projeto
 
-[**Link do projeto**](https://smanuelareif.github.io/web_project_around_react/)
+**Link do projeto:** COLE_AQUI_O_LINK_DO_PROJETO_PUBLICADO
+
+**Repositório GitHub:** COLE_AQUI_O_LINK_DO_REPOSITORIO
 
 ## Tecnologias utilizadas
 
