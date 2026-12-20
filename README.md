@@ -34,7 +34,7 @@ Certifique-se de ter o Node.js instalado.
 1. Clone este repositório:
 
    ```bash
-   git clone URL_DO_SEU_REPOSITORIO
+   git clone https://github.com/smanuelareif/web_project_around_react
    ```
 
 2. Entre na pasta do projeto:
