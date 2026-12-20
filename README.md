@@ -6,12 +6,6 @@ Projeto desenvolvido durante o curso de Desenvolvimento Web da TripleTen.
 
 Around the U.S. é uma aplicação web que apresenta cartões com imagens de diferentes lugares. Nesta etapa, o projeto foi migrado de HTML, CSS e JavaScript para React, utilizando componentes funcionais e gerenciamento de estado com Hooks.
 
-## Acesse o projeto
-
-**Link do projeto:** COLE_AQUI_O_LINK_DO_PROJETO_PUBLICADO
-
-**Repositório GitHub:** COLE_AQUI_O_LINK_DO_REPOSITORIO
-
 ## Tecnologias utilizadas
 
 - React
